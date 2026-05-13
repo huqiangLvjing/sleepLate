@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet publish:*)",
+      "Bash(/c/Users/huqiang/Downloads/dotnet-sdk-10.0.203-win-x64/dotnet publish:*)",
+      "Bash(taskkill /F /PID 54284)",
+      "Bash(taskkill //F //PID 54284)",
+      "Bash(C:/Users/huqiang/Downloads/dotnet-sdk-10.0.203-win-x64/dotnet publish:*)"
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+[12:49:48] Input password: '123456', Expected: '123456', Match: True
+[12:49:48] Password correct, closing lock form
+[12:49:49] Input password: '123456', Expected: '123456', Match: True
+[12:49:49] Password correct, closing lock form
+[12:49:51] Input password: '123456', Expected: '123456', Match: True
+[12:49:51] Password correct, closing lock form
+[12:49:52] Input password: '123456', Expected: '123456', Match: True
+[12:49:52] Password correct, closing lock form
+[12:49:53] Input password: '123456', Expected: '123456', Match: True
+[12:49:53] Password correct, closing lock form
+[12:49:53] Input password: '123456', Expected: '123456', Match: True
+[12:49:53] Password correct, closing lock form
+[12:49:53] Input password: '123456', Expected: '123456', Match: True
+[12:49:53] Password correct, closing lock form
+[12:49:54] Input password: '123456', Expected: '123456', Match: True
+[12:49:54] Password correct, closing lock form
+[12:49:54] Input password: '123456', Expected: '123456', Match: True
+[12:49:54] Password correct, closing lock form
+[12:49:54] Input password: '123456', Expected: '123456', Match: True
+[12:49:54] Password correct, closing lock form
+[12:49:55] Input password: '123456', Expected: '123456', Match: True
+[12:49:55] Password correct, closing lock form
+[12:49:57] Input password: '123456', Expected: '123456', Match: True
+[12:49:57] Password correct, closing lock form
+[12:49:57] Input password: '123456', Expected: '123456', Match: True
+[12:49:57] Password correct, closing lock form
+[12:49:57] Input password: '123456', Expected: '123456', Match: True
+[12:49:57] Password correct, closing lock form
+[12:49:58] Input password: '123456', Expected: '123456', Match: True
+[12:49:58] Password correct, closing lock form
+[12:49:59] Input password: '123456', Expected: '123456', Match: True
+[12:49:59] Password correct, closing lock form
+[12:49:59] Input password: '123456', Expected: '123456', Match: True
+[12:49:59] Password correct, closing lock form
+[12:50:00] Input password: '123456', Expected: '123456', Match: True
+[12:50:00] Password correct, closing lock form
+[12:50:00] Input password: '123456', Expected: '123456', Match: True
+[12:50:00] Password correct, closing lock form
+[12:50:00] Input password: '123456', Expected: '123456', Match: True
+[12:50:00] Password correct, closing lock form
+[12:50:02] Input password: '123456', Expected: '123456', Match: True
+[12:50:02] Password correct, closing lock form
+[12:50:02] Input password: '123456', Expected: '123456', Match: True
+[12:50:02] Password correct, closing lock form
+[12:50:02] Input password: '123456', Expected: '123456', Match: True
+[12:50:02] Password correct, closing lock form
+[12:50:02] Input password: '123456', Expected: '123456', Match: True
+[12:50:02] Password correct, closing lock form
+[12:50:04] Input password: '123456', Expected: '123456', Match: True
+[12:50:04] Password correct, closing lock form
+[12:50:04] Input password: '123456', Expected: '123456', Match: True
+[12:50:04] Password correct, closing lock form
+[12:50:04] Input password: '123456', Expected: '123456', Match: True
+[12:50:04] Password correct, closing lock form
+[12:50:05] Input password: '123456', Expected: '123456', Match: True
+[12:50:05] Password correct, closing lock form
+[12:50:05] Input password: '123456', Expected: '123456', Match: True
+[12:50:05] Password correct, closing lock form
+[12:50:05] Input password: '123456', Expected: '123456', Match: True
+[12:50:05] Password correct, closing lock form
+[12:50:05] Input password: '123456', Expected: '123456', Match: True
+[12:50:05] Password correct, closing lock form
+[12:50:06] Input password: '123456', Expected: '123456', Match: True
+[12:50:06] Password correct, closing lock form
+[12:50:06] Input password: '123456', Expected: '123456', Match: True
+[12:50:06] Password correct, closing lock form
+[19:30:48] Input password: '123456', Expected: '123456', Match: True
+[19:30:48] Password correct, closing lock form
+[20:03:11] Input password: '123456', Expected: '123456', Match: True
+[20:03:11] Password correct, closing lock form
+[20:11:23] Input password: '', Expected: '123456', Match: False
+[20:11:23] Password incorrect
+[20:11:28] Input password: '', Expected: '123456', Match: False
+[20:11:28] Password incorrect
+[20:11:39] Input password: '', Expected: '123456', Match: False
+[20:11:39] Password incorrect
+[20:11:39] Input password: '', Expected: '123456', Match: False
+[20:11:39] Password incorrect
+[20:11:39] Input password: '', Expected: '123456', Match: False
+[20:11:39] Password incorrect
+[20:11:40] Input password: '', Expected: '123456', Match: False
+[20:11:40] Password incorrect
+[20:11:40] Input password: '', Expected: '123456', Match: False
+[20:11:40] Password incorrect
+[20:20:00] Input password: '123456', Expected: '123456', Match: True
+[20:20:00] Password correct, closing lock form
+[20:21:17] Change password: input='123456', expected='godisgreat@2026', match=False, length input=6, length expected=15
+[20:21:25] Input password: '123456', Expected: '123456', Match: True
+[20:21:25] Password correct, closing lock form
+[20:35:01] Input password: 'godisgreet@2026', Expected: '123456', Match: False
+[20:35:01] Password incorrect
+[20:35:20] Input password: 'godisgreate@2026', Expected: '123456', Match: False
+[20:35:20] Password incorrect
+[00:48:35] Input password: '123456', Expected: '123456', Match: True
+[00:48:35] Password correct, closing lock form
